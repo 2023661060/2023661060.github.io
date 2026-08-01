@@ -1,0 +1,110 @@
+export const INITIAL_LIONS = [
+    {
+        id: 1,
+        name: "안수민아기사자",
+        role: "Frontend",
+        tech: ["HTML", "CSS", "JavaScript"],
+        summary: "프론트엔드를 배우고 있는 아기사자입니다 🦁",
+        intro: "웹 개발은 처음이라 아직 부족하지만 열심히 하겠습니다!",
+        email: "ysunou04@naver.com",
+        phone: "010-4635-6683",
+        isMe: true,
+        img: "/week06.JPG"
+    },
+    {
+        id: 2,
+        name: "안수민아기사자",
+        role: "Design",
+        tech: ["React", "JavaScript"],
+        summary: "UI를 고민하는 사자입니다.",
+        intro: "어흥!",
+        email: "ysunou04@naver.com",
+        phone: "010-4635-6683",
+        isMe: false,
+        img: "/lion.jpg"
+    },
+    {
+        id: 3,
+        name: "안수민아기사자",
+        role: "Backend",
+        tech: ["React", "JavaScript"],
+        summary: "서버 개발은 모르겠어요^^:",
+        intro: "어흥흥!",
+        email: "ysunou04@naver.com",
+        phone: "010-4635-6683",
+        isMe: false,
+        img: "/dog.jpg"
+    },
+    {
+        id: 4,
+        name: "안수민아기사자",
+        role: "Frontend",
+        tech: ["HTML", "CSS", "JavaScript"],
+        summary: "프론트엔드를 배우고 있는 아기사자입니다 🦁",
+        intro: "웹 개발은 처음이라 아직 부족하지만 열심히 하겠습니다!",
+        email: "ysunou04@naver.com",
+        phone: "010-4635-6683",
+        isMe: false,
+        img: "/week06.JPG"
+    },
+    {
+        id: 5,
+        name: "안수민아기사자",
+        role: "Design",
+        tech: ["React", "JavaScript"],
+        summary: "UI를 고민하는 사자입니다.",
+        intro: "어흥!",
+        email: "ysunou04@naver.com",
+        phone: "010-4635-6683",
+        isMe: false,
+        img: "/lion.jpg"
+    },
+    {
+        id: 6,
+        name: "안수민아기사자",
+        role: "Backend",
+        tech: ["React", "JavaScript"],
+        summary: "서버 개발은 모르겠어요^^;",
+        intro: "어흥흥!",
+        email: "ysunou04@naver.com",
+        phone: "010-4635-6683",
+        isMe: false,
+        img: "/dog.jpg"
+    },
+    {
+        id: 7,
+        name: "안수민아기사자",
+        role: "Frontend",
+        tech: ["HTML", "CSS", "JavaScript"],
+        summary: "프론트엔드를 배우고 있는 아기사자입니다 🦁",
+        intro: "웹 개발은 처음이라 아직 부족하지만 열심히 하겠습니다!",
+        email: "ysunou04@naver.com",
+        phone: "010-4635-6683",
+        isMe: false,
+        img: "/week06.JPG"
+    },
+    {
+        id: 8,
+        name: "안수민아기사자",
+        role: "Design",
+        tech: ["React", "JavaScript"],
+        summary: "UI를 고민하는 사자입니다.",
+        intro: "어흥!",
+        email: "ysunou04@naver.com",
+        phone: "010-4635-6683",
+        isMe: false,
+        img: "/lion.jpg"
+    },
+    {
+        id: 9,
+        name: "안수민아기사자",
+        role: "Backend",
+        tech: ["React", "JavaScript"],
+        summary: "서버 개발은 모르겠어요^^;",
+        intro: "어흥흥!",
+        email: "ysunou04@naver.com",
+        phone: "010-4635-6683",
+        isMe: false,
+        img: "/dog.jpg"
+    }
+];
